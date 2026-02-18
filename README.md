@@ -1,6 +1,6 @@
 <h1 align="center">Hey there! 👋 I'm Ruchika</h1> 
 <p align="center">
-  💻 Software Engineer | 🧠 AI/ML Explorer
+  💻 Generative AI Engineer 
 </p>
 
 <p align="center">
