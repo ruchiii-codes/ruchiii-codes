@@ -1,168 +1,117 @@
-<!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F5AF0,100:2CB67D&height=190&section=header&text=Ruchika%20Vispute&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=AI%20Engineer%20%C2%B7%20RAG%20%C2%B7%20LLM%20Apps%20%C2%B7%20Python&descSize=18&descAlignY=58&animation=fadeIn" alt="Ruchika Vispute — AI Engineer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F5AF0,100:2CB67D&height=190&section=header&text=Ruchika%20Vispute&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=AI%20Engineer%20%C2%B7%20LLM%20Applications%20%C2%B7%20RAG&descSize=18&descAlignY=58&animation=fadeIn" alt="Ruchika Vispute, AI Engineer" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2CB67D&center=true&vCenter=true&width=640&lines=I+build+AI+that+cites+its+sources+%F0%9F%93%9A;RAG+%C2%B7+Agents+%C2%B7+FastAPI+%C2%B7+React+%C2%B7+AWS;From+a+YouTube+video+to+a+grounded+chat+%F0%9F%8E%AC;Grounded+answers+%3E+confident+guesses" alt="Typing intro" />
+  <b>I design, ship and debug LLM applications end to end, from retrieval pipeline to cloud deployment.</b><br/>
+  <sub>Pune, India · B.Tech in Computer Science Engineering · Former AI Intern at Infosys Springboard</sub>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ruchika-vispute/"><img src="https://img.shields.io/badge/LinkedIn-Ruchika%20Vispute-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:ruchivispute05@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://img.shields.io/badge/Based%20in-Pune%2C%20India-7F5AF0?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Pune, India" />
-</p>
-
----
-
-## 👩‍💻 About me
-
-I'm an **AI engineer** who likes taking an idea all the way to a live URL: retrieval pipeline, API, frontend, tests, CI and cloud deployment.
-
-My focus is **RAG and LLM applications that stay honest**. They answer from real sources, say *"I don't know"* when the context runs out, and document their own limitations instead of hiding them.
-
-```python
-ruchika = {
-    "role":        "AI Engineer",
-    "based_in":    "Pune, India",
-    "education":   "Computer Science Engineering",
-    "focus":       ["RAG", "LLM agents", "tool-calling", "AI product engineering"],
-    "ships_with":  ["Python", "LangChain", "FastAPI", "React", "Docker", "AWS"],
-    "believes":    "a cited answer beats a confident guess",
-}
-```
-
----
-
-## 🚀 Featured projects
-
-### 🧠 [WorkMind: AI Enterprise Productivity Assistant](https://github.com/ruchiii-codes/AI-Enterprise-Productivity-Assistant)
-
-> One workspace to chat with your documents **and** act on Gmail, Google Calendar and GitHub in plain English.
-
-- **RAG pipeline**: semantic + BM25 hybrid retrieval, cross-encoder reranking, context compression and source citations
-- **Agents & tools**: an LLM planner routes requests and chains tools, e.g. *"find my GitHub activity and email me a summary"*; includes an MCP client/server
-- **Production setup**: JWT auth, rate limiting, Alembic migrations, CI, and deployment on **AWS** (Amplify, Elastic Beanstalk, RDS Postgres + pgvector, S3)
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![PostgreSQL](https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6F61?style=flat-square)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square)
-
-[![Live demo](https://img.shields.io/badge/▶%20Live%20demo-2CB67D?style=for-the-badge)](https://main.d2mxtlhcn93mnr.amplifyapp.com)
-[![Code](https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ruchiii-codes/AI-Enterprise-Productivity-Assistant)
-
-### 🎬 [AI Video Assistant](https://github.com/ruchiii-codes/AI-Video-Assistant)
-
-> Turn a YouTube link or an uploaded recording into a summary, action items, key decisions and open questions, then chat with it.
-
-- **Multilingual speech-to-text**: English with local Whisper, **Hinglish** translated to English with Sarvam AI
-- **Grounded RAG chat**: answers only from the transcript, and replies *"I could not find this information"* otherwise
-- **Shipped properly**: offline pytest suite, Ruff, GitHub Actions, Docker images published to GHCR, live on Streamlit Cloud
-
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square)
-![Whisper](https://img.shields.io/badge/Whisper-412991?style=flat-square&logo=openai&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-
-[![Live demo](https://img.shields.io/badge/▶%20Live%20demo-2CB67D?style=for-the-badge)](https://ruchiii-codes-ai-video-assistant-app-kwkiho.streamlit.app/)
-[![Code](https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ruchiii-codes/AI-Video-Assistant)
-
-### 🧪 More builds
-
-| Project | What it does | Stack |
-|---|---|---|
-| [🔎 AI Research Agent](https://github.com/ruchiii-codes/AI_Agent) | LangChain agent that picks between web search and Wikipedia, and returns Pydantic-validated research notes | LangChain · Groq · Pydantic |
-| [🛠️ Maintenance RAG Assistant](https://github.com/ruchiii-codes/Maintenance-RAG-Assistant) | Answers maintenance questions only from its knowledge base, and says "I don't know" otherwise | FAISS · Sentence Transformers |
-| [⚙️ Maintenance Agent](https://github.com/ruchiii-codes/Maintenance_agent) | Classifies plain-English complaints by category and priority, then logs them to SQLite | Python · SQLite |
-| [🖼️ AI Image Analyzer](https://github.com/ruchiii-codes/From-Alt-text-to-Real-Context-with-AI) | Team project for Infosys: alt text, SEO copy and social captions generated from images | Flask · BLIP · DETR · OpenAI |
-| [💬 AI Chatbot](https://github.com/ruchiii-codes/AI-Chatbot) | Local LLM chatbot with selectable personas and conversation memory | Flask · Ollama (Llama 3) |
-| [🛒 ApnaCart](https://github.com/ruchiii-codes/Apna_Cart_By_Reactjs) + [RAG bot](https://github.com/ruchiii-codes/RAG_CHATBOT) | A React shopping cart ([live](https://apna-cart-by-reactjs.vercel.app)), plus a RAG chatbot that answers questions about it | React · LangChain · FAISS |
-
----
-
-## 🧰 Tech stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,cpp,html,css&theme=dark" alt="Languages" /><br/>
-  <img src="https://skillicons.dev/icons?i=fastapi,flask,django,react,vite&theme=dark" alt="Frameworks" /><br/>
-  <img src="https://skillicons.dev/icons?i=postgres,sqlite,docker,aws,githubactions,git&theme=dark" alt="Data, cloud and tooling" />
-</p>
-
-<p align="center">
-  <b>GenAI & ML</b><br/>
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />
-  <img src="https://img.shields.io/badge/RAG-7F5AF0?style=flat-square" alt="RAG" />
-  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" />
-  <img src="https://img.shields.io/badge/Sentence%20Transformers-2CB67D?style=flat-square" alt="Sentence Transformers" />
-  <img src="https://img.shields.io/badge/Groq-F55036?style=flat-square" alt="Groq" />
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI" />
-  <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" />
-  <img src="https://img.shields.io/badge/Whisper-412991?style=flat-square&logo=openai&logoColor=white" alt="Whisper" />
-  <img src="https://img.shields.io/badge/MCP-000000?style=flat-square" alt="MCP" />
-  <br/>
-  <img src="https://img.shields.io/badge/ChromaDB-FF6F61?style=flat-square" alt="ChromaDB" />
-  <img src="https://img.shields.io/badge/FAISS-0467DF?style=flat-square&logo=meta&logoColor=white" alt="FAISS" />
-  <img src="https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="pgvector" />
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
-  <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="pytest" />
+  <a href="https://www.linkedin.com/in/ruchika-vispute/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:ruchivispute05@gmail.com"><img src="https://img.shields.io/badge/Email-7F5AF0?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://main.d2mxtlhcn93mnr.amplifyapp.com"><img src="https://img.shields.io/badge/Live%20project-2CB67D?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="Live project" /></a>
 </p>
 
 ---
 
-## 🧭 How I build
+## About
 
-| | |
+I'm a Computer Science Engineering graduate who builds **production-minded LLM applications in Python**. My main project is a RAG assistant that I designed and deployed myself, covering hybrid retrieval, a FastAPI backend, a React frontend, and AWS infrastructure with CI/CD.
+
+What I care about most is that the system **stays honest**. I measure retrieval quality instead of eyeballing it, trace failures in production, and add tests so the system falls back safely instead of quietly giving a wrong answer.
+
+<table>
+  <tr>
+    <td align="center" width="25%"><b>2</b><br/><sub>LLM apps deployed</sub></td>
+    <td align="center" width="25%"><b>149</b><br/><sub>offline tests (Video Assistant)</sub></td>
+    <td align="center" width="25%"><b>30</b><br/><sub>labelled questions in the retrieval eval</sub></td>
+    <td align="center" width="25%"><b>0</b><br/><sub>stored AWS keys (OIDC CI/CD)</sub></td>
+  </tr>
+</table>
+
+---
+
+## Featured work
+
+### 🧠 WorkMind: AI Enterprise Productivity Assistant
+**Multi-tenant RAG assistant on AWS** that answers questions over uploaded documents with cited sources, and acts on Gmail, Google Calendar and GitHub through tool calling.
+
+<sub>`Python` `FastAPI` `React` `PostgreSQL + pgvector` `LangChain` `Langfuse` `Docker` `AWS` `GitHub Actions` `MCP`</sub>
+
+- **Retrieval:** hybrid semantic + BM25 search with cross-encoder reranking, and a distance-ranked fallback that keeps the context size constant
+- **Evaluation:** a harness that scores Hit Rate, Precision, Recall and MRR on 30 labelled questions
+- **Security:** found and fixed a cross-account data exposure flaw by enforcing JWT-derived identity on every user-scoped endpoint, then locked the fix in with a regression suite
+- **Debugging in production:** used Langfuse traces to find follow-ups that lost conversational context and answers that cited sources they hadn't used, then added tests that enforce a safe fallback
+- **Infrastructure:** Elastic Beanstalk (Docker), RDS PostgreSQL, S3, CloudFront and Amplify; GitHub Actions with OIDC means no stored AWS credentials, and releases are gated by tests, manual approval and post-deploy health checks
+
+**[▶ Live demo](https://main.d2mxtlhcn93mnr.amplifyapp.com)** · **[Source](https://github.com/ruchiii-codes/AI-Enterprise-Productivity-Assistant)**
+
+### 🎬 AI Video Assistant: Video Summarization & RAG Chat
+Turns a YouTube video or an uploaded recording into a title, summary, action items, key decisions and open questions, then lets you **chat with the transcript**.
+
+<sub>`Python` `LangChain` `Groq` `Whisper` `Sarvam AI` `ChromaDB` `Streamlit` `Docker` `GitHub Actions`</sub>
+
+- **Multilingual speech-to-text:** English with local Whisper, Hinglish translated with Sarvam AI, and map-reduce summaries via Groq and LangChain
+- **Grounded RAG chat:** MiniLM embeddings and ChromaDB with a separate in-memory index per browser session; if the answer isn't in the transcript, it says so
+- **Reliability:** one shared pipeline for the web app and the CLI, API key and audio-length checks before any slow work, and **149 offline pytest tests** with mocked AI services
+- **CI/CD:** Ruff, pytest, and a Docker build plus smoke test; the tested image is published to GHCR, and the app is deployed on Streamlit Community Cloud with CPU-only PyTorch
+
+**[▶ Live demo](https://ruchiii-codes-ai-video-assistant-app-kwkiho.streamlit.app/)** · **[Source](https://github.com/ruchiii-codes/AI-Video-Assistant)**
+
+---
+
+## Experience
+
+**AI Intern · Infosys Springboard** <sub>· Remote · Feb 2025 – Mar 2025</sub><br/>
+Built [**From Alt Text to Real Context**](https://github.com/ruchiii-codes/From-Alt-text-to-Real-Context-with-AI), an image-understanding system that turns a single upload into context-aware alt text, SEO copy and social captions.
+
+- Chained **DETR** object detection into **BLIP** captioning so that descriptions name the objects actually in the image, with **Gemini** generating the downstream text
+- Served it as a **Flask** app with JSON endpoints, plus colour and composition analysis, DICOM medical-image support, and spoken output via gTTS for accessibility
+
+---
+
+## Other projects
+
+| Project | Highlights |
 |---|---|
-| 📚 **Grounded by default** | Answers come from retrieved context with citations. When the context runs out, the assistant says so. |
-| 🧪 **Tested without the network** | LLMs, speech models and embeddings are faked in tests, so CI runs fast and needs no API keys. |
-| 🚢 **Shipped, not just notebooks** | Docker, GitHub Actions, migrations and real deployments on AWS and Streamlit Cloud. |
-| 📝 **Honest docs** | Every flagship README has a *Known limitations* section, measured on the deployed system. |
+| [AI Research Agent](https://github.com/ruchiii-codes/AI_Agent) | LangChain agent that chooses between web search and Wikipedia; output is validated with Pydantic |
+| [Maintenance RAG Assistant](https://github.com/ruchiii-codes/Maintenance-RAG-Assistant) | FAISS + sentence-transformers Q&A that answers only from its documents and declines otherwise |
+| [AI Chatbot](https://github.com/ruchiii-codes/AI-Chatbot) | Flask + Ollama (Llama 3) chatbot with selectable personas and conversation memory |
+| [ApnaCart](https://github.com/ruchiii-codes/Apna_Cart_By_Reactjs) · [RAG bot](https://github.com/ruchiii-codes/RAG_CHATBOT) | A React cart app ([live](https://apna-cart-by-reactjs.vercel.app)), plus a FAISS + Hugging Face chatbot that answers questions about it |
 
 ---
 
-## 🗺️ My journey
+## Skills
 
-```text
-2024 ─┬─ Foundations      C++ · DSA · JavaScript mini-apps · React (ApnaCart)
-      └─ Backend          Python practice → Django → Mini X, a microblogging app
-2025 ─┬─ GenAI begins     LangChain · TechBot (Flask + PostgreSQL) · AI Image Analyzer (team, Infosys)
-      └─ First RAG        ApnaCart RAG chatbot with FAISS + Hugging Face
-2026 ─┬─ Going deeper     RAG building blocks · Maintenance RAG Assistant · local-LLM chatbot
-      └─ Production AI    WorkMind on AWS · AI Video Assistant · AI Research Agent
-```
-
-<!--
-  🏆 ACHIEVEMENTS & CERTIFICATIONS
-  Add your own verified certifications, internships or awards here, for example:
-
-  ## 🏆 Achievements & certifications
-  - **<Certificate name>**: <Issuer> (<Month Year>)
--->
+| Area | Tools & techniques |
+|---|---|
+| **AI & LLM engineering** | RAG, hybrid retrieval, parent-child chunking, cross-encoder reranking, query rewriting, HyDE, retrieval evaluation, agents & tool calling, MCP, prompt engineering |
+| **AI tooling** | LangChain, Hugging Face, sentence-transformers, pgvector, ChromaDB, FAISS, OpenRouter, Groq, Langfuse |
+| **Backend & data** | FastAPI, Flask, Streamlit, REST APIs, Pydantic, SQLAlchemy, Alembic, PostgreSQL, SQLite, JWT, OAuth 2.0 |
+| **Cloud & DevOps** | AWS, Docker, GitHub Actions, GitHub OIDC, GitHub Container Registry |
+| **ML & testing** | PyTorch, Transformers (BLIP, DETR), OpenCV, NLTK, pytest, Ruff |
+| **Languages** | Python, SQL, JavaScript, React, C, C++, HTML, CSS |
 
 ---
 
-## 📊 GitHub activity
+## Education & certifications
+
+🎓 **B.Tech, Computer Science Engineering**: PCET's Nutan College of Engineering and Research, Pune <sub>· 2022 – 2026</sub>
+
+📜 **Postman Student Expert**: API Fundamentals<br/>
+📜 **Tata iQ GenAI Powered Data Analytics Virtual Experience**: Forage<br/>
+📜 **Deloitte Data Analytics Virtual Experience Program**: Forage
+
+---
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ruchiii-codes&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=2CB67D" alt="Top languages" />
-  <img height="165" src="https://streak-stats.demolab.com?user=ruchiii-codes&theme=tokyonight&hide_border=true&background=0d1117&ring=7F5AF0&fire=2CB67D&currStreakLabel=2CB67D" alt="GitHub streak" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ruchiii-codes&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=2CB67D" alt="Top languages" />
+  <img height="150" src="https://streak-stats.demolab.com?user=ruchiii-codes&theme=tokyonight&hide_border=true&background=0d1117&ring=7F5AF0&fire=2CB67D&currStreakLabel=2CB67D" alt="GitHub streak" />
 </p>
 
----
-
 <p align="center">
-  <b>Always happy to talk AI / ML and software engineering.</b><br/>
-  Got an idea that needs RAG, agents or an LLM done right? Let's talk. 💬<br/><br/>
-  <a href="https://www.linkedin.com/in/ruchika-vispute/">LinkedIn</a> ·
-  <a href="mailto:ruchivispute05@gmail.com">Email</a> ·
-  <a href="https://github.com/ruchiii-codes?tab=repositories">All repositories</a>
+  <sub>Open to conversations about AI engineering · <a href="https://www.linkedin.com/in/ruchika-vispute/">LinkedIn</a> · <a href="mailto:ruchivispute05@gmail.com">ruchivispute05@gmail.com</a></sub>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F5AF0,100:2CB67D&height=110&section=footer" alt="" width="100%" />
